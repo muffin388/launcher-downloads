@@ -1,10 +1,15 @@
 {
 	"launcher": {
-		"datei": "dateien/launcher-1.1.zip",
+		"datei": "dateien/launcher-1.2.zip",
 		"datum": "2026-12-22",
-		"groesse": 37533331,
+		"groesse": 37540973,
 		"name": "Lumora",
 		"neuigkeiten": [
+			{
+				"datum": "2026-12-22",
+				"text": "Neu ist die Freundesliste. Du kannst Freunde über ihren Benutzernamen hinzufügen und sehen, wer online ist und was gerade gespielt wird. Das sehen nur bestätigte Freunde.",
+				"version": "1.2"
+			},
 			{
 				"datum": "2026-12-22",
 				"text": "Du kannst jetzt ein eigenes Konto erstellen. Dafür brauchst du einen Einladungscode. Zum Spielen musst du ab jetzt angemeldet sein.",
@@ -16,9 +21,9 @@
 				"version": "1.0"
 			}
 		],
-		"sha256": "66b2ec3d9acbdd8acea91d3b4e721097031600ca6367ea77180d968bba2e153e",
+		"sha256": "26160e4474c26acaf5de22fcba71e20cec3781e745b8997a030be05e43c19267",
 		"start": "Lumora.exe",
-		"version": "1.1"
+		"version": "1.2"
 	},
 	"titel": [
 		{
