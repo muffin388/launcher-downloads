@@ -1,0 +1,42 @@
+{
+	"launcher": {
+		"datei": "dateien/launcher-1.0.zip",
+		"datum": "2026-12-22",
+		"groesse": 37522157,
+		"name": "Lumora",
+		"neuigkeiten": [
+			{
+				"datum": "2026-12-22",
+				"text": "Die erste Version.",
+				"version": "1.0"
+			}
+		],
+		"sha256": "14534ff55b3b33bb43be6782b39a8a9cfb2a074149b854b9974123f7673b236d",
+		"start": "Lumora.exe",
+		"version": "1.0"
+	},
+	"titel": [
+		{
+			"art": "Spiel",
+			"banner": "bilder/cozy-survivor-banner-49385604.jpg",
+			"beschreibung": "Sammle Gold und XP, errichte Gebäude und stell eine Armee auf. Wenn es dunkel wird, musst du dein Dorf verteidigen.",
+			"cover": "bilder/cozy-survivor-cover-55f73aef.jpg",
+			"datei": "dateien/cozy-survivor-1.0.zip",
+			"datum": "2026-12-22",
+			"groesse": 45913823.0,
+			"id": "cozy-survivor",
+			"kurz": "Baue dein Dorf und überstehe die Nacht.",
+			"name": "Cozy Survivor",
+			"neuigkeiten": [
+				{
+					"datum": "2026-12-22",
+					"text": "Die erste Version im Launcher.",
+					"version": "1.0"
+				}
+			],
+			"sha256": "8001a6d0dafc3e5d729b7551062622b53d1603a5937b161b180418eb5c562ed2",
+			"start": "CozySurvivor.exe",
+			"version": "1.0"
+		}
+	]
+}
