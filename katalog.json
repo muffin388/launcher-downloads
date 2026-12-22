@@ -1,19 +1,24 @@
 {
 	"launcher": {
-		"datei": "dateien/launcher-1.0.zip",
+		"datei": "dateien/launcher-1.1.zip",
 		"datum": "2026-12-22",
-		"groesse": 37522157,
+		"groesse": 37533331,
 		"name": "Lumora",
 		"neuigkeiten": [
+			{
+				"datum": "2026-12-22",
+				"text": "Du kannst jetzt ein eigenes Konto erstellen. Dafür brauchst du einen Einladungscode. Zum Spielen musst du ab jetzt angemeldet sein.",
+				"version": "1.1"
+			},
 			{
 				"datum": "2026-12-22",
 				"text": "Die erste Version.",
 				"version": "1.0"
 			}
 		],
-		"sha256": "14534ff55b3b33bb43be6782b39a8a9cfb2a074149b854b9974123f7673b236d",
+		"sha256": "66b2ec3d9acbdd8acea91d3b4e721097031600ca6367ea77180d968bba2e153e",
 		"start": "Lumora.exe",
-		"version": "1.0"
+		"version": "1.1"
 	},
 	"titel": [
 		{
