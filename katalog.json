@@ -1,10 +1,15 @@
 {
 	"launcher": {
-		"datei": "dateien/launcher-1.2.zip",
+		"datei": "dateien/launcher-1.3.zip",
 		"datum": "2026-12-22",
-		"groesse": 37540973,
+		"groesse": 37542209,
 		"name": "Lumora",
 		"neuigkeiten": [
+			{
+				"datum": "2026-12-22",
+				"text": "Neuigkeiten können jetzt auch Bilder zeigen.",
+				"version": "1.3"
+			},
 			{
 				"datum": "2026-12-22",
 				"text": "Neu ist die Freundesliste. Du kannst Freunde über ihren Benutzernamen hinzufügen und sehen, wer online ist und was gerade gespielt wird. Das sehen nur bestätigte Freunde.",
@@ -21,9 +26,9 @@
 				"version": "1.0"
 			}
 		],
-		"sha256": "26160e4474c26acaf5de22fcba71e20cec3781e745b8997a030be05e43c19267",
+		"sha256": "7a83b67807136ab33ea3e8223bb3eb1b9c35cf78698680273e736f1fe4fd4aaa",
 		"start": "Lumora.exe",
-		"version": "1.2"
+		"version": "1.3"
 	},
 	"titel": [
 		{
@@ -31,22 +36,49 @@
 			"banner": "bilder/cozy-survivor-banner-49385604.jpg",
 			"beschreibung": "Sammle Gold und XP, errichte Gebäude und stell eine Armee auf. Wenn es dunkel wird, musst du dein Dorf verteidigen.",
 			"cover": "bilder/cozy-survivor-cover-55f73aef.jpg",
-			"datei": "dateien/cozy-survivor-1.0.zip",
+			"datei": "dateien/cozy-survivor-1.1.zip",
 			"datum": "2026-12-22",
-			"groesse": 45913823.0,
+			"groesse": 46201745.0,
 			"id": "cozy-survivor",
 			"kurz": "Baue dein Dorf und überstehe die Nacht.",
 			"name": "Cozy Survivor",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/cozy-survivor-neu-bc4dfcb8.jpg",
+							"text": "Die sechs neuen Bosse"
+						},
+						{
+							"datei": "bilder/cozy-survivor-neu-3861083b.jpg",
+							"text": "Hydra: ein Kopf ist schon ab, zwei sind noch übrig"
+						},
+						{
+							"datei": "bilder/cozy-survivor-neu-fd6e763e.jpg",
+							"text": "Medusas Blick versteinert deine Einheiten"
+						},
+						{
+							"datei": "bilder/cozy-survivor-neu-e49132ca.jpg",
+							"text": "Welcher Spiegelmagier ist der echte?"
+						},
+						{
+							"datei": "bilder/cozy-survivor-neu-7c90ceb8.jpg",
+							"text": "Kapitän Knochenbart nimmt dein Dorf unter Beschuss"
+						}
+					],
+					"datum": "2026-12-22",
+					"text": "Sechs neue Bosse greifen dein Dorf an, jeder mit einer eigenen Spezialattacke!\n\nNeue Bosse\n• Uhrmacher: Er wird immer schneller, dann bleibt er kurz stehen.\n• Hydra: Jeder ihrer drei Köpfe muss einzeln besiegt werden.\n• Medusa: Ihr Blick macht deine Einheiten kurz zu Stein.\n• Mumienkönig: Er weckt besiegte Monster noch einmal auf.\n• Spiegelmagier: Er macht Kopien von sich, nur eine ist echt.\n• Kapitän Knochenbart: Er schießt mit seinem Kanonenarm auf Gebäude.\nFür jeden gibt es eine Statue und eine Seite im Lexikon.\n\nBosse allgemein\n• Alle 10 Nächte kommt ein Boss, bei Hardcore alle 5 Nächte.\n• Bosse machen 1,5-mal so viel Schaden wie vorher, bei Hardcore 3-mal so viel.\n• Zerfällt der Lavatitan, hat jede Hälfte eine eigene Lebensleiste.\n\nDorf und Armee\n• Auf Rathaus-Level 7 und 9 gibt es jeweils eine Goldmine mehr.\n• Einheiten und Wächter stehen am Tag öfter einfach mal herum.\n• Neue Preise: Felswerfer 250, Lanzenreiter 750, Hexe 1.500, Eisenritter 4.000 und Drache 10.000 Gold.\n• Skills kosten jetzt 10-mal so viel XP. Was du schon gelernt hast, bleibt.\n\nAussehen\n• Kanone, Katapult und Bogenschützenturm haben keine Lichtstrahlen mehr, die Große Armbrust kein Leuchten.\n• Das Rathaus auf Level 13 hat keine goldenen Flügel mehr.\n\nDeine Spielstände bleiben erhalten.",
+					"version": "1.1"
+				},
 				{
 					"datum": "2026-12-22",
 					"text": "Die erste Version im Launcher.",
 					"version": "1.0"
 				}
 			],
-			"sha256": "8001a6d0dafc3e5d729b7551062622b53d1603a5937b161b180418eb5c562ed2",
+			"sha256": "f3dc561c1345c12e494ed5aa9bdf75e1d3afff3d4caca00fc8afa4f3d607ff85",
 			"start": "CozySurvivor.exe",
-			"version": "1.0"
+			"version": "1.1"
 		}
 	]
 }
