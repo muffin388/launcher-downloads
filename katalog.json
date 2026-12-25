@@ -2,7 +2,7 @@
 	"launcher": {
 		"datei": "dateien/launcher-1.3.zip",
 		"datum": "2026-12-22",
-		"groesse": 37542209,
+		"groesse": 37542209.0,
 		"name": "Lumora",
 		"neuigkeiten": [
 			{
@@ -79,6 +79,28 @@
 			"sha256": "f3dc561c1345c12e494ed5aa9bdf75e1d3afff3d4caca00fc8afa4f3d607ff85",
 			"start": "CozySurvivor.exe",
 			"version": "1.1"
+		},
+		{
+			"art": "Spiel",
+			"banner": "bilder/lapfever-banner-165ba602.jpg",
+			"beschreibung": "Wähle eins von elf Autos, gestalte es in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde.",
+			"cover": "bilder/lapfever-cover-0a7f0e48.jpg",
+			"datei": "dateien/lapfever-1.0.zip",
+			"datum": "2026-12-25",
+			"groesse": 38792740,
+			"id": "lapfever",
+			"kurz": "Fahr Rennen auf acht Strecken und jage deine Bestzeit.",
+			"name": "Lapfever",
+			"neuigkeiten": [
+				{
+					"datum": "2026-12-25",
+					"text": "Die erste Version im Launcher.",
+					"version": "1.0"
+				}
+			],
+			"sha256": "5835b293def2d609c653621a2ede52fd3ca596421e485ef4ab34a2b82cedd56f",
+			"start": "Lapfever.exe",
+			"version": "1.0"
 		}
 	]
 }
