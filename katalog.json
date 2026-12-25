@@ -83,24 +83,55 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/lapfever-banner-165ba602.jpg",
-			"beschreibung": "Wähle eins von elf Autos, gestalte es in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde.",
+			"beschreibung": "Such dir dein erstes Auto aus, sammle Münzen und schalte alle 13 Autos frei. Gestalte sie in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde.",
 			"cover": "bilder/lapfever-cover-0a7f0e48.jpg",
-			"datei": "dateien/lapfever-1.0.zip",
+			"datei": "dateien/lapfever-1.1.zip",
 			"datum": "2026-12-25",
-			"groesse": 38792740,
+			"groesse": 38841442,
 			"id": "lapfever",
 			"kurz": "Fahr Rennen auf acht Strecken und jage deine Bestzeit.",
 			"name": "Lapfever",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/lapfever-neu-e1427acf.jpg",
+							"text": "Der Bumerang lenkt mit allen vier Rädern"
+						},
+						{
+							"datei": "bilder/lapfever-neu-87cc7b6b.jpg",
+							"text": "Orkan V1: 2.000 PS und bis zu 700 km/h"
+						},
+						{
+							"datei": "bilder/lapfever-neu-4b61abc9.jpg",
+							"text": "Im Shop gibt es Autos und Teile"
+						},
+						{
+							"datei": "bilder/lapfever-neu-b8c173c3.jpg",
+							"text": "Am Anfang suchst du dir ein Auto aus"
+						},
+						{
+							"datei": "bilder/lapfever-neu-05daf0c3.jpg",
+							"text": "Die neue Auswahl mit großen Bildern"
+						},
+						{
+							"datei": "bilder/lapfever-neu-9c4d3096.jpg",
+							"text": "Siegerehrung nach einem gewonnenen Grand Prix"
+						}
+					],
+					"datum": "2026-12-25",
+					"text": "Zwei extreme neue Autos, ein Shop und ein Tutorial!\n\nNeue Autos\n• Bumerang: Alle vier Räder lenken mit, damit fährt er extrem scharfe Kurven.\n• Orkan V1: 2.000 PS und bis zu 700 km/h.\n• Runden mit diesen beiden zählen nicht als Bestzeit.\n\nShop\n• Du suchst dir ein erstes Auto aus. Alle anderen kaufst du mit Münzen oder spielst sie frei, nur den Orkan V1 gibt es bloß zu kaufen.\n• Das gilt auch, wenn du schon gespielt hast: Beim ersten Start wählst du einmal dein erstes Auto.\n• Im Shop gibt es auch Teile wie Goldfelgen, Neonlicht und Rennflügel.\n\nRennen\n• Neuer Schwierigkeitsgrad „Unmöglich“.\n• Nach dem Ziel schaust du den anderen Fahrern zu.\n• Rechte Maustaste halten: nach hinten schauen.\n• Wer den Grand Prix gewinnt, bekommt eine Siegerehrung.\n\nMenü und Anzeige\n• Neues Tutorial für den Einstieg.\n• Erst die Strecke wählen, dann das Auto, beides mit großen Bildern.\n• Mehr Platz auf dem Kennzeichen: hinten passen bis zu vier Zahlen hin.\n• Der Gang steht jetzt kleiner unter dem Tempo, und dein Pfeil auf der Karte ist nicht mehr so groß.\n\nDeine Bestzeiten und Münzen bleiben erhalten.",
+					"version": "1.1"
+				},
 				{
 					"datum": "2026-12-25",
 					"text": "Die erste Version im Launcher.",
 					"version": "1.0"
 				}
 			],
-			"sha256": "5835b293def2d609c653621a2ede52fd3ca596421e485ef4ab34a2b82cedd56f",
+			"sha256": "cfc865a0c9ff702609a95658b06081734f353b675e1c2de3ffac1401d902d1fe",
 			"start": "Lapfever.exe",
-			"version": "1.0"
+			"version": "1.1"
 		}
 	]
 }
