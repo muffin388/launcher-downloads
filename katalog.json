@@ -2,7 +2,7 @@
 	"launcher": {
 		"datei": "dateien/launcher-1.4.zip",
 		"datum": "2026-12-26",
-		"groesse": 37542337,
+		"groesse": 37542337.0,
 		"name": "Lumora",
 		"neuigkeiten": [
 			{
@@ -156,6 +156,46 @@
 			"sha256": "3856c48343ab059fe566e57e9b52e7d996976cecb85df122d01799bcb2200796",
 			"start": "Lapfever.exe",
 			"version": "1.2"
+		},
+		{
+			"art": "Spiel",
+			"banner": "bilder/panzerspiel-banner-b4dfc55e.jpg",
+			"beschreibung": "Such dir einen von 14 Panzern aus und kämpfe mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
+			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
+			"datei": "dateien/panzerspiel-1.0.zip",
+			"datum": "2026-12-27",
+			"groesse": 43754226,
+			"id": "panzerspiel",
+			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
+			"name": "Panzerspiel",
+			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/panzerspiel-neu-bee9dec3.jpg",
+							"text": "In der Lobby suchst du deinen Panzer aus"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-737f89d4.jpg",
+							"text": "Kampf um Punkt B im Dorf"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-f9eedfea.jpg",
+							"text": "Mit der Grille 15 zielst du von oben"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-ff0b7d74.jpg",
+							"text": "Der Forschungsbaum mit allen Nationen"
+						}
+					],
+					"datum": "2026-12-27",
+					"text": "Die erste Version vom Panzerspiel ist da!\n\nSchlacht\n• 15 gegen 15 gegen Computergegner, mit Dorf, Wald und Feldern.\n• Haltet die Punkte A, B und C und sammelt Siegpunkte, oder zerstört alle Gegner.\n• Treffer an der Seite machen 1,5-mal so viel Schaden, am Heck 2-mal so viel.\n\nPanzer\n• 14 Panzer aus vier Nationen, alle von Anfang an spielbar.\n• Im Forschungsbaum siehst du alle Panzer nach Nation und Stufe.\n• Die Grille 15 ist Artillerie: Du zielst von oben und schießt im Bogen über Häuser.\n\nSteuerung\n• W, A, S, D fahren, Maus zielen, Linksklick schießen.\n• Umschalt oder Mausrad öffnet das Zielfernrohr.\n• Rechtsklick halten: Der Turm bleibt stehen.\n• Tab zeigt die Abschüsse, Esc das Menü.",
+					"version": "1.0"
+				}
+			],
+			"sha256": "6f2cb694997bad362f33da56dc24912dbae5e217fba3d57437e329e459eb4ede",
+			"start": "Panzerspiel.exe",
+			"version": "1.0"
 		}
 	]
 }
