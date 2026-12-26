@@ -1,10 +1,15 @@
 {
 	"launcher": {
-		"datei": "dateien/launcher-1.3.zip",
-		"datum": "2026-12-22",
-		"groesse": 37542209.0,
+		"datei": "dateien/launcher-1.4.zip",
+		"datum": "2026-12-26",
+		"groesse": 37542337,
 		"name": "Lumora",
 		"neuigkeiten": [
+			{
+				"datum": "2026-12-26",
+				"text": "Spiele mit Online-Modus kennen jetzt deinen Benutzernamen, als erstes Lapfever. Mehr vom Konto bekommen sie nicht.",
+				"version": "1.4"
+			},
 			{
 				"datum": "2026-12-22",
 				"text": "Neuigkeiten können jetzt auch Bilder zeigen.",
@@ -26,9 +31,9 @@
 				"version": "1.0"
 			}
 		],
-		"sha256": "7a83b67807136ab33ea3e8223bb3eb1b9c35cf78698680273e736f1fe4fd4aaa",
+		"sha256": "2b3e0090c54ab9037d0e1203d173c5705e681bd359bae1d19947b237ffb2ae23",
 		"start": "Lumora.exe",
-		"version": "1.3"
+		"version": "1.4"
 	},
 	"titel": [
 		{
@@ -83,15 +88,34 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/lapfever-banner-165ba602.jpg",
-			"beschreibung": "Such dir dein erstes Auto aus, sammle Münzen und schalte alle 13 Autos frei. Gestalte sie in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde.",
+			"beschreibung": "Such dir dein erstes Auto aus, sammle Münzen und schalte alle 13 Autos frei. Gestalte sie in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde. Online fährst du mit bis zu drei Freunden.",
 			"cover": "bilder/lapfever-cover-0a7f0e48.jpg",
-			"datei": "dateien/lapfever-1.1.zip",
-			"datum": "2026-12-25",
-			"groesse": 38841442,
+			"datei": "dateien/lapfever-1.2.zip",
+			"datum": "2026-12-26",
+			"groesse": 44624055.0,
 			"id": "lapfever",
-			"kurz": "Fahr Rennen auf acht Strecken und jage deine Bestzeit.",
+			"kurz": "Fahr Rennen auf acht Strecken und jage deine Bestzeit, allein oder online mit Freunden.",
 			"name": "Lapfever",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/lapfever-neu-a5240055.jpg",
+							"text": "Online gegen deine Freunde"
+						},
+						{
+							"datei": "bilder/lapfever-neu-24c06a00.jpg",
+							"text": "Im Raum sucht sich jeder sein Auto aus"
+						},
+						{
+							"datei": "bilder/lapfever-neu-3c9d6aca.jpg",
+							"text": "Der Gastgeber wählt die Strecke"
+						}
+					],
+					"datum": "2026-12-26",
+					"text": "Fahr jetzt online gegen deine Freunde!\n\nOnline\n• Erstelle einen Raum und schick deinen Freunden den Code. Ihr könnt zu viert fahren.\n• Jeder wählt eins seiner Autos, der Gastgeber sucht die Strecke aus.\n• Du fährst mit deinem Benutzernamen aus dem Launcher. Dafür brauchst du Lumora 1.4.\n• Für jeden Mitspieler, den du schlägst, bekommst du 20 Münzen.\n• Alle brauchen diese Version von Lapfever.\n\nMusik und Klang\n• Es gibt jetzt Hintergrundmusik. Die Lautstärke stellst du in den Einstellungen ein.\n• Jedes Auto hat einen eigenen Motorsound.\n\nAutos\n• Runden mit dem Bumerang zählen jetzt als Bestzeit.\n• Der Orkan V1 wiegt nur noch 700 kg.\n\nMenü\n• Hast du das Tutorial gespielt, findest du es in den Einstellungen.\n\nDeine Bestzeiten, Autos und Münzen bleiben erhalten.",
+					"version": "1.2"
+				},
 				{
 					"bilder": [
 						{
@@ -129,9 +153,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "cfc865a0c9ff702609a95658b06081734f353b675e1c2de3ffac1401d902d1fe",
+			"sha256": "3856c48343ab059fe566e57e9b52e7d996976cecb85df122d01799bcb2200796",
 			"start": "Lapfever.exe",
-			"version": "1.1"
+			"version": "1.2"
 		}
 	]
 }
