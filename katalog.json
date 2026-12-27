@@ -160,15 +160,38 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/panzerspiel-banner-b4dfc55e.jpg",
-			"beschreibung": "Such dir einen von 14 Panzern aus und kämpfe mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
+			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 90 Panzer aus acht Ländern frei. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
 			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
-			"datei": "dateien/panzerspiel-1.1.zip",
+			"datei": "dateien/panzerspiel-1.2.zip",
 			"datum": "2026-12-27",
-			"groesse": 43900415,
+			"groesse": 72724501,
 			"id": "panzerspiel",
 			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
 			"name": "Tank Down",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/panzerspiel-neu-7fbd78a6.jpg",
+							"text": "Such dir deinen ersten Panzer aus"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-356beff4.jpg",
+							"text": "Mit Erfahrung schaltest du neue Panzer frei"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-89e76a18.jpg",
+							"text": "Im Busch bist du getarnt"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-3a6db3ef.jpg",
+							"text": "Das Dorf hat viele neue Details"
+						}
+					],
+					"datum": "2026-12-27",
+					"text": "Das bisher größte Update: 90 Panzer, und du schaltest sie selbst frei!\n\nErfahrung und Freischalten\n• Beim ersten Start suchst du dir einen Panzer der Stufe I aus. Alle anderen sind gesperrt.\n• Ein Sieg bringt 15 Erfahrung, jeder Kill 2.\n• Im Forschungsbaum schaltest du damit neue Panzer frei. Stufe II kostet 30, danach kostet jede Stufe doppelt so viel.\n• Jedes Lumora-Konto hat seinen eigenen Fortschritt. Er ist auf deinem Computer gespeichert.\n\nPanzer\n• 90 statt 14 Panzer, von Stufe I bis X.\n• Neue Länder: Schweden, Japan, China und Großbritannien.\n• In einer Runde kommen höchstens drei Stufen vor, zum Beispiel I, II und III.\n\nSchlachtfeld\n• Schönere Büsche und Bäume und mehr Details auf der Karte.\n• Büsche tarnen dich, bis du schießt oder ein Gegner ganz nah ist.\n• Zäune, Kisten und Bäume gehen richtig kaputt und klingen besser.\n\nAußerdem\n• Am Ende der Runde siehst du dein Ergebnis.\n• Artillerie macht von oben 1,5-mal so viel Schaden und wechselt öfter die Stellung.\n• Rückwärts lenkt der Panzer jetzt in die Richtung, die du drückst.",
+					"version": "1.2"
+				},
 				{
 					"datum": "2026-12-27",
 					"text": "Das Panzerspiel heißt jetzt Tank Down!\n\n• Neuer Name im Spiel und im Launcher.\n• Neues Programmsymbol.\n\nDeine Einstellungen bleiben erhalten.",
@@ -198,9 +221,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "34a836a7baa8c7b1827a14968daa285c7c9708612bcf092bd6889b3a55d30920",
+			"sha256": "4cd4ab87b9e72b9bab421d0c9ae0bc15f0a06eaa2e5b1dafbac12e9358bef723",
 			"start": "Panzerspiel.exe",
-			"version": "1.1"
+			"version": "1.2"
 		}
 	]
 }
