@@ -160,15 +160,38 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/panzerspiel-banner-b4dfc55e.jpg",
-			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 90 Panzer aus acht Ländern frei. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
+			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 114 Panzer aus acht Ländern frei. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
 			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
-			"datei": "dateien/panzerspiel-1.2.zip",
+			"datei": "dateien/panzerspiel-1.3.zip",
 			"datum": "2026-12-27",
-			"groesse": 72724501,
+			"groesse": 82387341,
 			"id": "panzerspiel",
 			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
 			"name": "Tank Down",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/panzerspiel-neu-4d6626e6.jpg",
+							"text": "Nach mehreren Treffern stürzt ein Haus ein"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-9f0c7007.jpg",
+							"text": "Über den Schutt kannst du fahren"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-08b5898b.jpg",
+							"text": "Die Häuser haben viel mehr Details"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-f8ff873c.jpg",
+							"text": "In der Lobby kannst du Panzer verkaufen"
+						}
+					],
+					"datum": "2026-12-27",
+					"text": "Jetzt stürzen Häuser ein!\n\nSchlachtfeld\n• Nach mehreren Treffern bricht ein Haus zusammen, mit Trümmern, Staub und lautem Krach.\n• Danach kannst du über den Schutt fahren und darüber hinweg schießen.\n• Häuser, Ruinen und Bunker haben viel mehr Details, zum Beispiel Dachziegel, Mauerwerk und Fensterläden.\n• Büsche außerhalb der Stadt sind größer und tarnen dich besser.\n\nPanzer\n• 24 neue Panzer, jetzt sind es 114.\n• Du kannst Panzer verkaufen: Rechtsklick auf den Panzer in der Lobby. Du bekommst die Hälfte der Erfahrung zurück.\n\nDein Fortschritt bleibt erhalten.",
+					"version": "1.3"
+				},
 				{
 					"bilder": [
 						{
@@ -221,9 +244,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "4cd4ab87b9e72b9bab421d0c9ae0bc15f0a06eaa2e5b1dafbac12e9358bef723",
+			"sha256": "5a4e1391e54a391fed198d545849efadb7b2865c7e72bb69b78bccbaa3ce2432",
 			"start": "Panzerspiel.exe",
-			"version": "1.2"
+			"version": "1.3"
 		}
 	]
 }
