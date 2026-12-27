@@ -162,13 +162,18 @@
 			"banner": "bilder/panzerspiel-banner-b4dfc55e.jpg",
 			"beschreibung": "Such dir einen von 14 Panzern aus und kämpfe mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
 			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
-			"datei": "dateien/panzerspiel-1.0.zip",
+			"datei": "dateien/panzerspiel-1.1.zip",
 			"datum": "2026-12-27",
-			"groesse": 43754226,
+			"groesse": 43900415,
 			"id": "panzerspiel",
 			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
-			"name": "Panzerspiel",
+			"name": "Tank Down",
 			"neuigkeiten": [
+				{
+					"datum": "2026-12-27",
+					"text": "Das Panzerspiel heißt jetzt Tank Down!\n\n• Neuer Name im Spiel und im Launcher.\n• Neues Programmsymbol.\n\nDeine Einstellungen bleiben erhalten.",
+					"version": "1.1"
+				},
 				{
 					"bilder": [
 						{
@@ -193,9 +198,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "6f2cb694997bad362f33da56dc24912dbae5e217fba3d57437e329e459eb4ede",
+			"sha256": "34a836a7baa8c7b1827a14968daa285c7c9708612bcf092bd6889b3a55d30920",
 			"start": "Panzerspiel.exe",
-			"version": "1.0"
+			"version": "1.1"
 		}
 	]
 }
