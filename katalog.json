@@ -160,15 +160,38 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/panzerspiel-banner-b4dfc55e.jpg",
-			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 114 Panzer aus acht Ländern frei. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
+			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 144 Panzer aus acht Ländern frei. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
 			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
-			"datei": "dateien/panzerspiel-1.3.zip",
-			"datum": "2026-12-27",
-			"groesse": 82387341,
+			"datei": "dateien/panzerspiel-1.4.zip",
+			"datum": "2026-12-28",
+			"groesse": 109451039,
 			"id": "panzerspiel",
 			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
 			"name": "Tank Down",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/panzerspiel-neu-b104e21a.jpg",
+							"text": "Auch Ruinen stürzen jetzt ein"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-8b7f1206.jpg",
+							"text": "Die Glühbirne zeigt, dass du entdeckt wurdest"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-7c8fab1e.jpg",
+							"text": "Das Dorf mit neuen Oberflächen"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-ec3dafba.jpg",
+							"text": "Neu dabei: der IS-3"
+						}
+					],
+					"datum": "2026-12-28",
+					"text": "Fahr einfach durch die Wand!\n\nSchlachtfeld\n• Häuser und Ruinen kannst du jetzt umfahren oder zerschießen, auch die Windmühle und den Holzturm. Nur Bunker halten stand.\n• Schwere Panzer schieben viel leichtere Panzer und Wracks vor sich her.\n• Boden, Häuser und Panzer haben eine richtige Oberfläche, zum Beispiel Ziegel, Holz und Erde.\n• Wirst du entdeckt, leuchtet eine Glühbirne auf und es bimmelt. Unten siehst du immer, ob du getarnt oder entdeckt bist.\n• Ist ein Punkt eingenommen, fahren die Computerpanzer weiter und bleiben nicht mehr dort stehen.\n\nGeräusche\n• Der Motor klingt tiefer und rauer, das Klappern beim Fahren ist weg.\n• Schüsse, Treffer und zerbrechende Mauern klingen neu.\n\nPanzer\n• 30 neue Panzer, jetzt sind es 144. Darunter sind IS-2 und IS-3.\n• Im Forschungsbaum steht jetzt auch das Gewicht.\n\nDein Fortschritt bleibt erhalten.",
+					"version": "1.4"
+				},
 				{
 					"bilder": [
 						{
@@ -244,9 +267,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "5a4e1391e54a391fed198d545849efadb7b2865c7e72bb69b78bccbaa3ce2432",
+			"sha256": "aad99a80f759fdba204966f8993cf669f0ec64bb9b2a204aa4732c8443cb27f8",
 			"start": "Panzerspiel.exe",
-			"version": "1.3"
+			"version": "1.4"
 		}
 	]
 }
