@@ -160,15 +160,38 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/panzerspiel-banner-b4dfc55e.jpg",
-			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 144 Panzer aus acht Ländern frei. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
+			"beschreibung": "Such dir deinen ersten Panzer aus, sammle Erfahrung und schalte 144 Panzer aus acht Ländern frei. Dazu gibt es vier geheime Spezialpanzer. Du kämpfst mit deinem Team gegen Computergegner. Haltet die drei Punkte auf der Karte oder zerstört alle Gegner. Wer zerstört ist, schaut den anderen zu, einen Neustart in der Runde gibt es nicht.",
 			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
-			"datei": "dateien/panzerspiel-1.4.zip",
-			"datum": "2026-12-28",
-			"groesse": 109451039,
+			"datei": "dateien/panzerspiel-1.5.zip",
+			"datum": "2026-12-29",
+			"groesse": 111223564,
 			"id": "panzerspiel",
 			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
 			"name": "Tank Down",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/panzerspiel-neu-995a10e5.jpg",
+							"text": "Der Gletscher friert Gegner ein"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-5442530c.jpg",
+							"text": "Der Orkan mit seiner Minigun"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-81b0d804.jpg",
+							"text": "Der Behemoth hat zwei Rohre"
+						},
+						{
+							"datei": "bilder/panzerspiel-neu-14c5125f.jpg",
+							"text": "Die neue Flagge mit den Spezialpanzern"
+						}
+					],
+					"datum": "2026-12-29",
+					"text": "Vier geheime Spezialpanzer sind da!\n\nSpezialpanzer\n• Im Forschungsbaum gibt es ganz unten eine neue Flagge mit Sternen. Dort kannst du dir alle vier ansehen.\n• Freischalten geht nur mit dem richtigen Wort im neuen Chat der Lobby. Findest du alle heraus?\n• Behemoth: zwei Rohre, jedes lädt für sich nach.\n• Kupferkäfer: ein Dampf-Panzer, der alle zwei Sekunden schießt.\n• Orkan: hat eine Minigun mit 200 Schuss und Dauerfeuer. Mit R lädst du nach.\n• Gletscher: Wen er trifft, der friert ein und fährt drei Sekunden nur halb so schnell.\n\nLobby\n• Oben gibt es jetzt einen Chat für Commands. Mit /hilfe siehst du, was er kann.\n\nSchlachtfeld\n• Wenn ein Haus einstürzt, staubt es viel weniger.\n\nDein Fortschritt bleibt erhalten.",
+					"version": "1.5"
+				},
 				{
 					"bilder": [
 						{
@@ -267,9 +290,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "aad99a80f759fdba204966f8993cf669f0ec64bb9b2a204aa4732c8443cb27f8",
+			"sha256": "cdc19f2106220d6cf09e1edb7a1d94991a3385ad8fc11c4b169ad07043cc7073",
 			"start": "Panzerspiel.exe",
-			"version": "1.4"
+			"version": "1.5"
 		}
 	]
 }
