@@ -88,15 +88,42 @@
 		{
 			"art": "Spiel",
 			"banner": "bilder/lapfever-banner-165ba602.jpg",
-			"beschreibung": "Such dir dein erstes Auto aus, sammle Münzen und schalte alle 13 Autos frei. Gestalte sie in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde. Online fährst du mit bis zu drei Freunden.",
+			"beschreibung": "Such dir dein erstes Auto aus, sammle Münzen und schalte alle 13 Autos frei. Gestalte sie in der Garage und fahr gegen elf Gegner. Im Grand Prix sammelst du Punkte über vier Rennen, im Modus „Geist“ fährst du gegen deine eigene beste Runde. In der Formel 1 geht es über 15 Runden, und alle Autos haben die gleiche Technik. Online fährst du mit bis zu drei Freunden.",
 			"cover": "bilder/lapfever-cover-0a7f0e48.jpg",
-			"datei": "dateien/lapfever-1.2.zip",
-			"datum": "2026-12-26",
-			"groesse": 44624055.0,
+			"datei": "dateien/lapfever-1.3.zip",
+			"datum": "2026-12-31",
+			"groesse": 45963472,
 			"id": "lapfever",
 			"kurz": "Fahr Rennen auf acht Strecken und jage deine Bestzeit, allein oder online mit Freunden.",
 			"name": "Lapfever",
 			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/lapfever-neu-e48b993d.jpg",
+							"text": "Formel 1: 15 Runden, und alle haben die gleiche Technik"
+						},
+						{
+							"datei": "bilder/lapfever-neu-58de2442.jpg",
+							"text": "Strecke, Modus und Schwierigkeit wählen"
+						},
+						{
+							"datei": "bilder/lapfever-neu-63038ad8.jpg",
+							"text": "Wer Gegner rausrammt, bekommt eine Zeitstrafe"
+						},
+						{
+							"datei": "bilder/lapfever-neu-7d722937.jpg",
+							"text": "Für jeden gewonnenen Grand Prix gibt es einen Pokal"
+						},
+						{
+							"datei": "bilder/lapfever-neu-b6b7f757.jpg",
+							"text": "Deine Siege stehen oben rechts"
+						}
+					],
+					"datum": "2026-12-31",
+					"text": "Neuer Modus: Formel 1!\n\nFormel 1\n• 15 Runden am Stück auf einer Strecke deiner Wahl.\n• Alle Autos haben die gleiche Technik wie deins, es zählt also nur, wie gut du fährst.\n• Du startest aus der Mitte des Feldes.\n• Es gibt dreimal so viele Münzen wie im Einzelrennen.\n\nGrand Prix\n• Wer einen Gegner so rammt, dass er nicht weiterfahren kann, bekommt 5 Sekunden Zeitstrafe. Kleine Rempler zählen nicht.\n• Du siehst jetzt, wie viele Grand Prix du schon gewonnen hast.\n• Bei der Siegerehrung läuft ruhige Klaviermusik.\n\nFahren und Klang\n• Beim Lenken bewegen sich alle Autos viel weicher.\n• Die Motoren klingen abwechslungsreicher: Du hörst, ob du Gas gibst und wann du schaltest.\n\nMenü\n• Nach einem Sieg erscheint keine Meldung mehr über neue Autos. Du findest sie direkt in deiner Garage.\n\nFür Online-Rennen brauchen alle diese Version. Deine Bestzeiten, Autos und Münzen bleiben erhalten.",
+					"version": "1.3"
+				},
 				{
 					"bilder": [
 						{
@@ -153,9 +180,9 @@
 					"version": "1.0"
 				}
 			],
-			"sha256": "3856c48343ab059fe566e57e9b52e7d996976cecb85df122d01799bcb2200796",
+			"sha256": "27b5d205785445a7a95730082309e69927b69a2706aa7331565a4fb229c5ce94",
 			"start": "Lapfever.exe",
-			"version": "1.2"
+			"version": "1.3"
 		},
 		{
 			"art": "Spiel",
@@ -164,7 +191,7 @@
 			"cover": "bilder/panzerspiel-cover-8ada285e.jpg",
 			"datei": "dateien/panzerspiel-1.5.zip",
 			"datum": "2026-12-29",
-			"groesse": 111223564,
+			"groesse": 111223564.0,
 			"id": "panzerspiel",
 			"kurz": "Fahr deinen Panzer in die Schlacht, 15 gegen 15.",
 			"name": "Tank Down",
