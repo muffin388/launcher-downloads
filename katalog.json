@@ -92,7 +92,7 @@
 			"cover": "bilder/lapfever-cover-0a7f0e48.jpg",
 			"datei": "dateien/lapfever-1.3.zip",
 			"datum": "2026-12-31",
-			"groesse": 45963472,
+			"groesse": 45963472.0,
 			"id": "lapfever",
 			"kurz": "Fahr Rennen auf acht Strecken und jage deine Bestzeit, allein oder online mit Freunden.",
 			"name": "Lapfever",
@@ -320,6 +320,46 @@
 			"sha256": "cdc19f2106220d6cf09e1edb7a1d94991a3385ad8fc11c4b169ad07043cc7073",
 			"start": "Panzerspiel.exe",
 			"version": "1.5"
+		},
+		{
+			"art": "Spiel",
+			"banner": "bilder/valogame-banner-21a2fd89.jpg",
+			"beschreibung": "Zwei Teams, eine Bombe: Die Angreifer legen sie auf A oder B, die Verteidiger halten sie auf. Wer zuerst sieben Runden hat, gewinnt. Dazu gibt es Deathmatch, Team-Deathmatch und eigene Spiele. Freie Plätze füllen Bots in drei Stärken. Mit einem Gruppencode spielst du mit Freunden im selben WLAN.",
+			"cover": "bilder/valogame-cover-a9a873aa.jpg",
+			"datei": "dateien/valogame-1.0.zip",
+			"datum": "2026-12-31",
+			"groesse": 73742045,
+			"id": "valogame",
+			"kurz": "Taktischer Shooter, 5 gegen 5: Leg die Bombe oder entschärfe sie.",
+			"name": "Valogame",
+			"neuigkeiten": [
+				{
+					"bilder": [
+						{
+							"datei": "bilder/valogame-neu-f1ef141f.jpg",
+							"text": "Leg die Bombe auf A oder B"
+						},
+						{
+							"datei": "bilder/valogame-neu-e3a2da40.jpg",
+							"text": "In der Lobby wählst du den Modus"
+						},
+						{
+							"datei": "bilder/valogame-neu-4eb37ba6.jpg",
+							"text": "Schilder zeigen dir den Weg"
+						},
+						{
+							"datei": "bilder/valogame-neu-8e13cc32.jpg",
+							"text": "Mit Freunden in einer Gruppe"
+						}
+					],
+					"datum": "2026-12-31",
+					"text": "Die erste Version von Valogame ist da!\n\nSpielmodi\n• Ungewertet: 5 gegen 5 mit Bombe. Wer zuerst sieben Runden hat, gewinnt, nach sechs Runden wechseln die Seiten.\n• Deathmatch: jeder gegen jeden bis 25 Abschüsse.\n• Team-Deathmatch: zwei Teams bis 50 Abschüsse.\n• Eigenes Spiel: Modus, Runden und Anzahl der Bots stellst du selbst ein.\n\nMap und Waffen\n• Die Map „Hafen“ hat drei Wege und zwei Bombenplätze.\n• Du spielst mit AK-47, Pistole, Messer und AWP mit Zielfernrohr.\n• Bots gibt es in den Stärken Leicht, Mittel und Schwer.\n\nMit Freunden\n• Öffne deine Gruppe und gib den Gruppencode weiter. Das klappt bisher nur im selben WLAN.\n\nSteuerung\n• W, A, S, D laufen, Maus zielen, Linksklick schießen, Rechtsklick visieren.\n• E halten: Bombe legen oder entschärfen.\n• Umschalt leise gehen, Strg hocken, R nachladen, 1 bis 4 Waffe wechseln.\n• Tasten und Fadenkreuz änderst du in den Einstellungen.\n\nInventar, Shop und gewertete Spiele kommen später.",
+					"version": "1.0"
+				}
+			],
+			"sha256": "e820c886915c1e3ca39e93270d5be4f2f0eaadb4af3ad6f6b049a153207a3409",
+			"start": "Valogame.exe",
+			"version": "1.0"
 		}
 	]
 }
